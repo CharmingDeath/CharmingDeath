@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="185" height="56" viewBox="0 0 185 56" role="img" aria-label="LinkedIn">
+<title>LinkedIn</title>
+<defs>
+  <linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="185" y2="56">
+    <stop offset="0" stop-color="#05080f"/><stop offset="1" stop-color="#0a1630"/>
+  </linearGradient>
+  <radialGradient id="haze" gradientUnits="userSpaceOnUse" cx="157.25" cy="56" r="111">
+    <stop offset="0" stop-color="#2f7dff" stop-opacity="0.22"/><stop offset="1" stop-color="#2f7dff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#ffffff" stop-opacity="0.13"/>
+    <stop offset="0.45" stop-color="#ffffff" stop-opacity="0.04"/>
+    <stop offset="1" stop-color="#ffffff" stop-opacity="0.07"/>
+  </linearGradient>
+  <radialGradient id="fog"><stop offset="0" stop-color="#a8c4ee" stop-opacity="0.16"/><stop offset="1" stop-color="#a8c4ee" stop-opacity="0"/></radialGradient>
+  <linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f7dff"/><stop offset="1" stop-color="#1d4fd8"/></linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#86d7ff"/><stop offset="1" stop-color="#2f7dff"/></linearGradient>
+  <filter id="glow" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+    <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+  </filter>
+  <filter id="frost" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="9"/></filter>
+  <clipPath id="card"><rect width="185" height="56" rx="28"/></clipPath>
+</defs>
+<style>
+  .trail{opacity:.35}
+  .fogA{animation:fogA 18s ease-in-out infinite alternate}
+  .fogB{animation:fogB 22s ease-in-out infinite alternate}
+  @keyframes fogA{to{transform:translate(60px,18px)}}
+  @keyframes fogB{to{transform:translate(-50px,-14px)}}
+  .beat{animation:beat 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes beat{0%,100%{opacity:.55;transform:scale(1)}50%{opacity:1;transform:scale(1.35)}}
+  @media (prefers-reduced-motion: reduce){*{animation:none!important}}@keyframes p0{from{stroke-dashoffset:60}to{stroke-dashoffset:-141}}.p0{animation:p0 2.5s linear 0s infinite}@keyframes p1{from{stroke-dashoffset:60}to{stroke-dashoffset:-89}}.p1{animation:p1 2s linear -0.7s infinite}@keyframes p2{from{stroke-dashoffset:60}to{stroke-dashoffset:-137}}.p2{animation:p2 2.3s linear -1.7s infinite}@keyframes p3{from{stroke-dashoffset:60}to{stroke-dashoffset:-85}}.p3{animation:p3 1.8s linear -0.2s infinite}</style>
+<g clip-path="url(#card)">
+  <rect width="185" height="56" fill="url(#bg)"/>
+  <rect width="185" height="56" fill="url(#haze)"/>
+  
+  <g fill="none" stroke="#21477f" stroke-width="2" stroke-linejoin="round" opacity="0.8"><path d="M179 52L149 51.9L123.2 29.8L89 51.9L61.1 29.8"/><path d="M61.1 29.8L44.1 42.3L22.1 46.1L8.5 65.2L-6.1 81.1"/><path d="M179 52L156.9 31.7L139.6 6.8L118.9 -15L73.9 -5.9"/><path d="M73.9 -5.9L56.2 2.7L35.3 1.8L18.1 13.2L5.2 32.4"/></g><g fill="none" stroke="#86d7ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity="0.8"><path class="p0" d="M179 52L149 51.9L123.2 29.8L89 51.9L61.1 29.8" stroke-dasharray="60 241" stroke-dashoffset="-63"/><path class="p0 trail" d="M179 52L149 51.9L123.2 29.8L89 51.9L61.1 29.8" stroke-dasharray="30 241" stroke-dashoffset="-63" style="animation-delay:0.2s"/><path class="p1" d="M61.1 29.8L44.1 42.3L22.1 46.1L8.5 65.2L-6.1 81.1" stroke-dasharray="60 189" stroke-dashoffset="-40"/><path class="p1 trail" d="M61.1 29.8L44.1 42.3L22.1 46.1L8.5 65.2L-6.1 81.1" stroke-dasharray="30 189" stroke-dashoffset="-40" style="animation-delay:-0.5s"/><path class="p2" d="M179 52L156.9 31.7L139.6 6.8L118.9 -15L73.9 -5.9" stroke-dasharray="60 237" stroke-dashoffset="-61"/><path class="p2 trail" d="M179 52L156.9 31.7L139.6 6.8L118.9 -15L73.9 -5.9" stroke-dasharray="30 237" stroke-dashoffset="-61" style="animation-delay:-1.5s"/><path class="p3" d="M73.9 -5.9L56.2 2.7L35.3 1.8L18.1 13.2L5.2 32.4" stroke-dasharray="60 185" stroke-dashoffset="-38"/><path class="p3 trail" d="M73.9 -5.9L56.2 2.7L35.3 1.8L18.1 13.2L5.2 32.4" stroke-dasharray="30 185" stroke-dashoffset="-38" style="animation-delay:-0.1s"/></g>
+  
+  <clipPath id="g"><rect x="3" y="3" width="179" height="50" rx="25"/></clipPath>
+  <g clip-path="url(#g)">
+    <rect x="3" y="3" width="179" height="50" fill="url(#bg)"/>
+    <g filter="url(#frost)" opacity="1"><g fill="none" stroke="#21477f" stroke-width="2" stroke-linejoin="round" opacity="0.8"><path d="M179 52L149 51.9L123.2 29.8L89 51.9L61.1 29.8"/><path d="M61.1 29.8L44.1 42.3L22.1 46.1L8.5 65.2L-6.1 81.1"/><path d="M179 52L156.9 31.7L139.6 6.8L118.9 -15L73.9 -5.9"/><path d="M73.9 -5.9L56.2 2.7L35.3 1.8L18.1 13.2L5.2 32.4"/></g><g fill="none" stroke="#86d7ff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#glow)" opacity="0.8"><path class="p0" d="M179 52L149 51.9L123.2 29.8L89 51.9L61.1 29.8" stroke-dasharray="60 241" stroke-dashoffset="-63"/><path class="p0 trail" d="M179 52L149 51.9L123.2 29.8L89 51.9L61.1 29.8" stroke-dasharray="30 241" stroke-dashoffset="-63" style="animation-delay:0.2s"/><path class="p1" d="M61.1 29.8L44.1 42.3L22.1 46.1L8.5 65.2L-6.1 81.1" stroke-dasharray="60 189" stroke-dashoffset="-40"/><path class="p1 trail" d="M61.1 29.8L44.1 42.3L22.1 46.1L8.5 65.2L-6.1 81.1" stroke-dasharray="30 189" stroke-dashoffset="-40" style="animation-delay:-0.5s"/><path class="p2" d="M179 52L156.9 31.7L139.6 6.8L118.9 -15L73.9 -5.9" stroke-dasharray="60 237" stroke-dashoffset="-61"/><path class="p2 trail" d="M179 52L156.9 31.7L139.6 6.8L118.9 -15L73.9 -5.9" stroke-dasharray="30 237" stroke-dashoffset="-61" style="animation-delay:-1.5s"/><path class="p3" d="M73.9 -5.9L56.2 2.7L35.3 1.8L18.1 13.2L5.2 32.4" stroke-dasharray="60 185" stroke-dashoffset="-38"/><path class="p3 trail" d="M73.9 -5.9L56.2 2.7L35.3 1.8L18.1 13.2L5.2 32.4" stroke-dasharray="30 185" stroke-dashoffset="-38" style="animation-delay:-0.1s"/></g></g>
+    <ellipse class="fogA" cx="56.699999999999996" cy="20.5" rx="80.55" ry="30" fill="url(#fog)"/>
+    <ellipse class="fogB" cx="137.25" cy="43" rx="71.60000000000001" ry="25" fill="url(#fog)"/>
+    <rect x="3" y="3" width="179" height="50" fill="url(#glass)"/>
+  </g>
+  <rect x="3.5" y="3.5" width="178" height="49" rx="25" fill="none" stroke="rgba(180, 210, 255, 0.30)"/>
+  <rect x="4.5" y="4.5" width="176" height="47" rx="24" fill="none" stroke="#ffffff" stroke-opacity="0.07"/>
+  <circle cx="30" cy="28" r="18" fill="url(#tile)"/>
+  <g transform="translate(19.5 17.5) scale(0.875)" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="7.5" width="17" height="12" rx="2.5"/><path d="M9 7.5V5.8c0-.9.7-1.6 1.6-1.6h2.8c.9 0 1.6.7 1.6 1.6v1.7M3.5 12.5h17"/></g>
+  <text x="60" y="34.5" font-family="'Avenir Next', Avenir, 'Segoe UI', 'Trebuchet MS', Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#eef5ff">LinkedIn</text>
+</g>
+</svg>
