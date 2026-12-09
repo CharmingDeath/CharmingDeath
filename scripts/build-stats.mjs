@@ -56,7 +56,11 @@ function crunch(data) {
   for (; i >= 0 && days[i].count > 0; i--) current++;
 
   const bytes = {};
-  for (const r of data.repos) for (const [k, v] of Object.entries(r.langs)) if (!SKIP_LANGUAGES.has(k)) bytes[k] = (bytes[k] || 0) + v;
+  // this profile repo's own scripts aren't counted in your languages
+  for (const r of data.repos) {
+    if (r.name.toLowerCase() === LOGIN.toLowerCase()) continue;
+    for (const [k, v] of Object.entries(r.langs)) if (!SKIP_LANGUAGES.has(k)) bytes[k] = (bytes[k] || 0) + v;
+  }
   const sum = Object.values(bytes).reduce((s, v) => s + v, 0) || 1;
   const langs = Object.entries(bytes)
     .sort((a, b) => b[1] - a[1])
@@ -194,7 +198,7 @@ function draw(s) {
   ${L.base}${L.pulses}
   ${glassPanel({ id: "g", ...G, behind: L.base + L.pulses, behindOpacity: 0.55 })}
   <g font-family="${T.font}">${out}</g>`;
-  const label = `${LOGIN}'s GitHub stats: ${s.total} contributions in the last 12 months, busiest day ${s.best.count}, current streak ${s.current} days, ${s.publicRepos} public repos. Top languages: ${s.langs.map((l) => `${l.name} ${Math.round(l.pct)}%`).join(", ")}.`;
+  const label = `${LOGIN}'s GitHub stats: ${s.total} contributions in the last 12 months, busiest day ${s.best.count}, current streak ${s.current} ${s.current === 1 ? "day" : "days"}, ${s.publicRepos} public repos. Top languages: ${s.langs.map((l) => `${l.name} ${Math.round(l.pct)}%`).join(", ")}.`;
   return frame(W, H, 26, body, L.css, label);
 }
 
